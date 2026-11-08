@@ -117,4 +117,5 @@ python cli.py --tor --check
 Only download content you own, that is freely licensed, or that you have permission to download. Respect copyright and each site's terms of service.
 
 ## License
-MIT
+
+Copyright (c) 2026 BajanBob. All rights reserved. See [LICENSE](LICENSE).
