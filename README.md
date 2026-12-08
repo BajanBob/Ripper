@@ -105,8 +105,8 @@ python cli.py --tor --check
 **Limits:** these routes hide your IP from the site, but the Tor exit, SSH server or VPN provider can see your traffic metadata. Many video sites slow down or block Tor and some VPN addresses. Tor downloads are much slower. If you already use a system-wide VPN app, you don't need any of these modes.
 
 ## Mobile (iOS / Android)
-- **iOS:** not supported. Apple only allows apps through the App Store, which doesn't accept video downloaders for sites like YouTube, and Python desktop apps can't run on iOS.
-- **Android:** this desktop app can't be packaged as an APK as-is (Tkinter doesn't run on Android). A separate Android app could be built, or you can run the command-line tool today in [Termux](https://termux.dev): `pkg install python ffmpeg && pip install yt-dlp`.
+- **Android:** a separate Android app is in the `android` folder and builds to **VideoDownloader.apk** (Android 8 or newer, phones and tablets). Paste a link or tap **Share → Video Downloader** in YouTube or your browser. Choose best/1080p/720p/480p MP4 or MP3 audio, a whole playlist, or saving as a ZIP. Files go to **Downloads/VideoDownloader**. It uses the same yt-dlp engine as the desktop app, and **Update download engine** keeps it working when sites change. Download `VideoDownloader-android` from the Actions run or the release, and see `android/INSTALL.txt`.
+- **iOS:** not supported. Apple only allows apps through the App Store, which doesn't accept video downloaders for sites like YouTube.
 
 ## Troubleshooting
 - **A site stopped working:** sites change often. Run `pip install -U yt-dlp`, or download the latest release.

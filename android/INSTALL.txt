@@ -1,0 +1,19 @@
+VIDEO DOWNLOADER for Android (Android 8 or newer)
+
+Install
+1. Copy VideoDownloader.apk to your phone (USB cable, Google Drive, WhatsApp to yourself, or download it on the phone).
+2. Tap the file. If Android says installs from this source are blocked, tap Settings, turn on
+   "Allow from this source", then go back and tap Install.
+3. If Play Protect warns that the app is unknown, tap "More details" then "Install anyway".
+   (It isn't from the Play Store, so Google hasn't scanned it.)
+4. Open Video Downloader. The first start takes a little while as it prepares the download engine.
+
+Use
+- Paste a link and tap Download, or in YouTube / your browser tap Share -> Video Downloader.
+- Several links: one per line.
+- Files are saved in Downloads/VideoDownloader (open the Files app -> Downloads).
+- If a site stops working, tap "Update download engine" (needs internet).
+
+Updating the app: install the new VideoDownloader.apk over the old one; your downloads are kept.
+
+Only download videos you have the right to keep. Respect copyright and each site's terms.

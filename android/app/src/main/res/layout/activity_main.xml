@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#06101A" android:fillViewport="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="18dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="VIDEO DOWNLOADER" android:textColor="#D8E6F2" android:textSize="22sp"
+            android:textStyle="bold" android:letterSpacing="0.12" />
+        <TextView android:id="@+id/engine" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Starting…" android:textColor="#7F97AD" android:textSize="12sp" android:layout_marginBottom="16dp" />
+
+        <TextView style="@style/Label" android:text="Video link" />
+        <EditText android:id="@+id/url" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/field" android:padding="12dp" android:hint="https://…"
+            android:textColor="#D8E6F2" android:textColorHint="#4F6A82" android:inputType="textUri"
+            android:importantForAutofill="no" android:minLines="2" android:gravity="top" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp">
+            <Button android:id="@+id/paste" style="@style/Small" android:text="Paste" />
+            <Button android:id="@+id/clear" style="@style/Small" android:text="Clear" android:layout_marginStart="8dp" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#7F97AD"
+            android:textSize="12sp" android:text="Tip: in YouTube or your browser tap Share → Video Downloader. Several links? Put one per line." />
+
+        <TextView style="@style/Label" android:text="Format" android:layout_marginTop="16dp" />
+        <RadioGroup android:id="@+id/format" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/fBest" style="@style/Radio" android:text="Video, best quality (MP4)" android:checked="true" />
+            <RadioButton android:id="@+id/f1080" style="@style/Radio" android:text="Video, up to 1080p (MP4)" />
+            <RadioButton android:id="@+id/f720" style="@style/Radio" android:text="Video, up to 720p (MP4), smaller" />
+            <RadioButton android:id="@+id/f480" style="@style/Radio" android:text="Video, up to 480p (MP4), smallest" />
+            <RadioButton android:id="@+id/fMp3" style="@style/Radio" android:text="Audio only (MP3)" />
+        </RadioGroup>
+
+        <CheckBox android:id="@+id/playlist" style="@style/Radio" android:text="Whole playlist (when the link is a playlist)" android:layout_marginTop="8dp" />
+        <CheckBox android:id="@+id/zip" style="@style/Radio" android:text="Save as a ZIP file" />
+
+        <Button android:id="@+id/download" android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="16dp" android:background="@drawable/button" android:text="Download"
+            android:textColor="#06101A" android:textSize="17sp" android:textStyle="bold" />
+        <Button android:id="@+id/cancel" style="@style/Small" android:text="Cancel" android:visibility="gone"
+            android:layout_marginTop="8dp" />
+
+        <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:max="1000" android:progressTint="#2EE6A6" android:visibility="gone" />
+        <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#D8E6F2" android:textSize="15sp" android:layout_marginTop="8dp" />
+        <Button android:id="@+id/open" style="@style/Small" android:text="Open" android:visibility="gone" android:layout_marginTop="6dp" />
+
+        <TextView style="@style/Label" android:text="Details" android:layout_marginTop="18dp" />
+        <TextView android:id="@+id/log" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/field" android:padding="10dp" android:textColor="#9FB6CB" android:textSize="11sp"
+            android:fontFamily="monospace" android:textIsSelectable="true" android:minLines="4" />
+
+        <Button android:id="@+id/update" style="@style/Small" android:text="Update download engine" android:layout_marginTop="14dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#7F97AD"
+            android:textSize="11sp" android:layout_marginTop="10dp"
+            android:text="Files are saved in Downloads/VideoDownloader. If a site stops working, tap Update download engine. Only download videos you have the right to keep: respect copyright and each site's terms." />
+    </LinearLayout>
+</ScrollView>
